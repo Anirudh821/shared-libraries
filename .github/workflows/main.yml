@@ -1,15 +1,16 @@
-name: CI
+name: Anirudh Build
 
 on: 
-  push: 
-    branches: [ main ]
+  push:
+    branches: [main]
 
 jobs:
-  build: 
+  build:
+    name: Build and test
     runs-on: ubuntu-slim
-    steps:
-      - uses: actions/checkout@v4 
-      - name: oneliner
-        run: ls -la
-  
 
+    steps:
+      - uses: actions/checkout@v4
+      - name: oneliner
+        run: "HI I am Anirudh Hegde"
+    
