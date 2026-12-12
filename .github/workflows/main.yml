@@ -1,4 +1,4 @@
-name: Anirudh Build
+name: Anirudh CI
 
 on: 
   push:
@@ -6,11 +6,9 @@ on:
 
 jobs:
   build:
-    name: Build and test
     runs-on: ubuntu-slim
 
     steps:
       - uses: actions/checkout@v4
-      - name: oneliner
-        run: echo HI I am Anirudh Hegde
-    
+      - name: Hoooo
+        run: echo Hello
