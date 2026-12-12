@@ -10,6 +10,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4 
       - name: oneliner
-        run: ls -ltr
+        run: ls -la
   
 
