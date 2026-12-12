@@ -12,5 +12,5 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: oneliner
-        run: HI I am Anirudh Hegde
+        run: echo HI I am Anirudh Hegde
     
